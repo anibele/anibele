@@ -19,25 +19,27 @@ Portfólio profissional
 
 [LinkedIn](https://linkedin.com/in/gustavoanibele/) · [E-mail](mailto:gustavoanibele@gmail.com)
 
+
 ---
 
 ## `~/` Projetos selecionados
 
-**`├──` DG7 Imóveis** <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/status-comercial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/status-comercial-light.svg"><img alt="Comercial" src="./assets/status-comercial-light.svg" width="78" height="22"></picture>
+**`├──` DG7 Imóveis** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/status-comercial-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/status-comercial-light.svg"><img align="middle" alt="Comercial" src="./assets/status-comercial-light.svg" width="78" height="22"></picture>
 
 Catálogo público e gestão interna de imóveis.  
 [Ver aplicação](https://dg7-imobiliaria-front.pages.dev/)
 
-**`├──` Pizzaria Mauá** <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/status-academico-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/status-academico-light.svg"><img alt="Acadêmico" src="./assets/status-academico-light.svg" width="81" height="22"></picture>
+**`├──` Pizzaria Mauá** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/status-academico-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/status-academico-light.svg"><img align="middle" alt="Acadêmico" src="./assets/status-academico-light.svg" width="81" height="22"></picture>
 
 Sistema integrado de pedidos, cozinha, caixa e gerência.  
 [Frontend](https://github.com/anibele/Pizzaria_FrontEnd-React-Vite-Axios) · [Backend](https://github.com/anibele/Pizzaria_BackEnd-SpringBootJPA-)
 
-**`└──` Adogte** <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/status-desenvolvimento-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/status-desenvolvimento-light.svg"><img alt="Em desenvolvimento" src="./assets/status-desenvolvimento-light.svg" width="146" height="22"></picture>
+**`└──` Adogte** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/status-desenvolvimento-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/status-desenvolvimento-light.svg"><img align="middle" alt="Em desenvolvimento" src="./assets/status-desenvolvimento-light.svg" width="146" height="22"></picture>
 
 Plataforma de adoção responsável; liderança de desenvolvimento.
 
 ---
+
 
 ## `~/` Tecnologias
 
